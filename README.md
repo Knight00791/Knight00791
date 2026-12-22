@@ -4,7 +4,7 @@ I'm a **Full-Stack Developer** and Computer Science (AI & ML) student from Ahmed
 
 ## 🚀 About Me
 - 🎓 B.Sc. Computer Science (AI & ML), 2024 – 2028
-- 📱 Building apps with React Native, Expo and Flutter
+- 📱 Building apps with React Native and Expo
 - 🌐 Building web apps with React, Node.js, Express and Supabase
 - 💾 Working with Python, TypeScript, JavaScript, Java and SQL
 - 📊 Exploring data with Pandas and Tableau
@@ -13,7 +13,6 @@ I'm a **Full-Stack Developer** and Computer Science (AI & ML) student from Ahmed
 ## 🌟 Featured Projects
 - **[Secure Residence](https://securedresidence.com)**: Society management app with visitor logs, QR gate passes, UPI maintenance payments and complaints. *React Native, Expo, TypeScript, Supabase*
 - **[OfficeTaste](https://officetaste.vercel.app/)**: QR-based cafeteria review and analytics platform with an admin portal. *React, Supabase, PostgreSQL*
-- **[Bunkers](https://github.com/Knight00791/Bunkers_app)**: Attendance tracker for college students with timetable integration. *Flutter*
 - **[Zomato Web Clone](https://github.com/Knight00791/Zomato-Clone)**: Front-end project inspired by Zomato's design.
 
 ## 🛠️ Tech Stack
@@ -28,8 +27,6 @@ I'm a **Full-Stack Developer** and Computer Science (AI & ML) student from Ahmed
 ![React](https://img.shields.io/badge/-React-20232A?logo=react&logoColor=white)
 ![React Native](https://img.shields.io/badge/-React_Native-20232A?logo=react&logoColor=white)
 ![Expo](https://img.shields.io/badge/-Expo-000020?logo=expo&logoColor=white)
-![Flutter](https://img.shields.io/badge/-Flutter-02569B?logo=flutter&logoColor=white)
-![Dart](https://img.shields.io/badge/-Dart-0175C2?logo=dart&logoColor=white)
 ![Node.js](https://img.shields.io/badge/-Node.js-339933?logo=node.js&logoColor=white)
 ![Express](https://img.shields.io/badge/-Express-000000?logo=express&logoColor=white)
 ![Supabase](https://img.shields.io/badge/-Supabase-1C1C1C?logo=supabase&logoColor=white)
